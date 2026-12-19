@@ -3,9 +3,20 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#25160f">
+  <meta name="theme-color" content="#21140e">
   <meta name="description" content="Planeje sua próxima noite de pizza com a Pizzaria Baggio. Confira endereço, horários e opções de pedido pelo perfil da unidade no Google.">
   <title>Pizzaria Baggio | Horários, localização e pedidos</title>
+  <link rel="canonical" href="https://darthackerarth.github.io/Baggio-/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="Pizzaria Baggio | Hoje é noite de pizza">
+  <meta property="og:description" content="Veja como consultar o cardápio, combinar seu pedido e planejar uma visita à Pizzaria Baggio.">
+  <meta property="og:url" content="https://darthackerarth.github.io/Baggio-/">
+  <meta property="og:image" content="https://darthackerarth.github.io/Baggio-/assets/compartilhamento.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Pizza cortada sobre a mesa em foto ilustrativa">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="assets/icone.png" type="image/png">
   <link rel="stylesheet" href="styles.css">
 </head>
@@ -19,7 +30,7 @@
         <a href="#pedido">Como pedir</a>
         <a href="#duvidas">Dúvidas</a>
       </nav>
-      <a class="button button-outline" href="#visita">Planejar visita <span aria-hidden="true">↗</span></a>
+      <a class="button button-outline" href="#visita">Planejar visita <span aria-hidden="true">↓</span></a>
     </div>
   </header>
 
@@ -27,11 +38,12 @@
     <section class="hero" aria-labelledby="titulo">
       <img src="assets/forno-900.webp" srcset="assets/forno-900.webp 900w, assets/forno-1600.webp 1600w" sizes="100vw" width="1600" height="1067" fetchpriority="high" alt="">
       <div class="wrap hero-inner">
+        <p class="eyebrow">Pizzaria Baggio</p>
         <h1 id="titulo">Hoje é noite<br><em>de pizza.</em></h1>
-        <p>Reúna quem você gosta. Confira como pedir ou planeje sua visita à Pizzaria Baggio.</p>
+        <p>Uma pizza para dividir e uma noite para reunir quem você gosta. Confira como pedir ou planeje sua visita.</p>
         <div class="actions">
           <a class="button" href="https://share.google/dr6vBFIsYCgmBOdzG">Ver contato no Google <span aria-hidden="true">↗</span></a>
-          <a class="text-link" href="#sabores">Explorar sabores <span aria-hidden="true">↓</span></a>
+          <a class="text-link" href="#visita">Ver localização e horários <span aria-hidden="true">↓</span></a>
         </div>
       </div>
     </section>
@@ -55,7 +67,10 @@
           <div class="card-copy"><h3>Azeitonas e legumes</h3><p>Uma combinação para quem gosta de sabores e texturas variados na mesma fatia.</p></div>
         </article>
       </div>
-      <p class="note">Fotos e sabores ilustrativos. Consulte o cardápio e a disponibilidade com a unidade.</p>
+      <div class="gallery-footer">
+        <p class="note">Fotos e sabores ilustrativos. Consulte o cardápio e a disponibilidade com a unidade.</p>
+        <a class="text-link" href="#pedido">Como consultar o cardápio <span aria-hidden="true">↓</span></a>
+      </div>
     </section>
 
     <section class="order section" id="pedido" aria-labelledby="titulo-pedido">
@@ -79,7 +94,10 @@
           <h2 id="titulo-visita">Planeje sua visita</h2>
           <p>Consulte o endereço e os horários atualizados no perfil da unidade antes de sair.</p>
         </div>
-        <a class="button" href="https://share.google/dr6vBFIsYCgmBOdzG">Ver localização e horários <span aria-hidden="true">↗</span></a>
+        <div class="visit-actions">
+          <a class="button" href="https://share.google/dr6vBFIsYCgmBOdzG">Ver localização e horários <span aria-hidden="true">↗</span></a>
+          <a class="text-link" href="#duvidas">Tirar dúvidas antes da visita <span aria-hidden="true">↓</span></a>
+        </div>
       </div>
     </section>
 
@@ -109,8 +127,14 @@
   <footer>
     <div class="wrap footer-inner">
       <a class="brand" href="#inicio"><small>Pizzaria</small>Baggio</a>
-      <a class="text-link" href="https://share.google/dr6vBFIsYCgmBOdzG">Perfil da pizzaria no Google <span aria-hidden="true">↗</span></a>
+      <div class="footer-links">
+        <a class="text-link" href="https://share.google/dr6vBFIsYCgmBOdzG">Perfil no Google <span aria-hidden="true">↗</span></a>
+        <a class="text-link" href="#inicio">Voltar ao topo <span aria-hidden="true">↑</span></a>
+      </div>
     </div>
   </footer>
+  <div class="mobile-contact" aria-label="Contato rápido">
+    <a class="button" href="https://share.google/dr6vBFIsYCgmBOdzG">Ver contato no Google <span aria-hidden="true">↗</span></a>
+  </div>
 </body>
 </html>
